@@ -62,7 +62,7 @@ void printFile(ostream &fileOut, int i, const vector<memory> &size){
 		else{
 			fileOut << memory.name;
 		}
-		fileOut << " " << memory.size << "]";
+		fileOut << " " << memory.size << "]" << " salto de línea";
 	}
 	fileOut << endl;
 }
