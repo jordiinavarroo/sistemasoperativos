@@ -1,0 +1,21 @@
+0 [0 hueco 2000] salto de línea
+10 [0 OS 200] [200 hueco 1800] salto de línea
+20 [0 OS 200] [200 P1 300] [500 hueco 1500] salto de línea
+30 [0 OS 200] [200 P1 300] [500 PE1 800] [1300 hueco 700] salto de línea
+40 [0 OS 200] [200 P1 300] [500 PE1 800] [1300 P2 200] [1500 hueco 500] salto de línea
+50 [0 OS 200] [200 P1 300] [500 PE1 800] [1300 P2 200] [1500 PE2 300] [1800 hueco 200] salto de línea
+60 [0 OS 200] [200 P1 300] [500 PE1 800] [1300 P2 200] [1500 PE2 300] [1800 P3 200] salto de línea
+70 [0 OS 200] [200 P1 300] [500 PE1 800] [1300 P2 200] [1500 P4 300] [1800 P3 200] salto de línea
+80 [0 OS 200] [200 P1 300] [500 P5 400] [900 hueco 400] [1300 P2 200] [1500 P4 300] [1800 P3 200] salto de línea
+90 [0 OS 200] [200 P1 300] [500 P5 400] [900 P6 200] [1100 hueco 200] [1300 P2 200] [1500 P4 300] [1800 P3 200] salto de línea
+100 [0 hueco 2000] salto de línea
+110 [0 OS 200] [200 hueco 1800] salto de línea
+120 [0 OS 200] [200 P1 300] [500 hueco 1500] salto de línea
+130 [0 OS 200] [200 P1 300] [500 PE1 800] [1300 hueco 700] salto de línea
+140 [0 OS 200] [200 P1 300] [500 PE1 800] [1300 P2 200] [1500 hueco 500] salto de línea
+150 [0 OS 200] [200 P1 300] [500 PE1 800] [1300 P2 200] [1500 PE2 300] [1800 hueco 200] salto de línea
+160 [0 OS 200] [200 P1 300] [500 PE1 800] [1300 P2 200] [1500 PE2 300] [1800 P3 200] salto de línea
+170 [0 OS 200] [200 P1 300] [500 hueco 800] [1300 P2 200] [1500 P4 300] [1800 P3 200] salto de línea
+180 [0 OS 200] [200 P1 300] [500 P5 400] [900 hueco 400] [1300 P2 200] [1500 P4 300] [1800 P3 200] salto de línea
+190 [0 OS 200] [200 P1 300] [500 P5 400] [900 P6 200] [1100 hueco 200] [1300 P2 200] [1500 P4 300] [1800 P3 200] salto de línea
+200 [0 hueco 2000] salto de línea
